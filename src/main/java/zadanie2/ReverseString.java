@@ -1,4 +1,4 @@
-package com.learn.tutorial.examples;
+package zadanie2;
 
 /*
 Zadanie 2: Odwracanie tekstu
@@ -21,4 +21,3 @@ public class ReverseString {
         // TODO: Tu zaimplementuj rozwiązanie.
     }
 }
-

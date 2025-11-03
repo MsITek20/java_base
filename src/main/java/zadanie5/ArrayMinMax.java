@@ -1,4 +1,4 @@
-package com.learn.tutorial.examples;
+package zadanie5;
 
 /*
 Zadanie 5: Minimum i maksimum w tablicy

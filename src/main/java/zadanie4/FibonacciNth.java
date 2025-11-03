@@ -1,4 +1,4 @@
-package com.learn.tutorial.examples;
+package zadanie4;
 
 /*
 Zadanie 3: N-ty wyraz Fibonacciego

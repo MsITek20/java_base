@@ -1,4 +1,4 @@
-package com.learn.tutorial.examples;
+package zadanie3;
 
 /*
 Zadanie 4: Sprawdzanie, czy liczba jest pierwsza
